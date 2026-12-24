@@ -4,116 +4,377 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NOVA Studio - Créativité et innovation digitale.">
-  <title>NOVA STUDIO — Digital Experience</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="NOVA STUDIO — Studio créatif digital. Design, développement web et branding premium.">
+
+  <title>NOVA STUDIO — Digital Beyond Limits</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+
 <body>
 
-  <div class="cursor-glow"></div>
+  <div class="page-loader" id="loader">
+    <div class="loader-logo">NOVA<span>.</span></div>
+    <div class="loader-track"><span></span></div>
+    <p>CREATING SOMETHING EXTRAORDINARY</p>
+  </div>
 
-  <header>
-    <a href="#" class="logo">NOVA<span>.</span></a>
-    <nav id="nav">
-      <a href="#home">Accueil</a>
-      <a href="#about">À propos</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+  <div class="cursor-dot"></div>
+
+  <header class="header" id="header">
+    <a href="#home" class="logo">NOVA<span>.</span></a>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home" class="nav-link active">Accueil</a>
+      <a href="#about" class="nav-link">Studio</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#projects" class="nav-link">Projets</a>
+      <a href="#contact" class="nav-link mobile-contact">Contact ↗</a>
     </nav>
-    <a href="#contact" class="nav-btn">Démarrer un projet ↗</a>
-    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <a href="#contact" class="header-cta">
+      Parlons de votre projet <span>↗</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Ouvrir le menu"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero" id="home">
+
+      <div class="hero-grid"></div>
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+
       <div class="hero-content">
-        <div class="tag"><span class="dot"></span> STUDIO DIGITAL CRÉATIF</div>
-        <h1>Le futur<br>commence <span>ici.</span></h1>
-        <p>Nous transformons les idées ambitieuses en expériences digitales exceptionnelles.</p>
-        <div class="hero-actions">
-          <a href="#services" class="primary-btn">Explorer nos services ↗</a>
-          <a href="#about" class="secondary-btn">Découvrir le studio</a>
+        <div class="availability reveal">
+          <span class="status-dot"></span>
+          STUDIO CRÉATIF INDÉPENDANT
+          <span class="availability-year">2026</span>
         </div>
-        <div class="hero-stats">
-          <div><strong>120+</strong><small>Projets réalisés</small></div>
-          <div><strong>98%</strong><small>Clients satisfaits</small></div>
-          <div><strong>5 ans</strong><small>D'innovation</small></div>
+
+        <h1 class="hero-title reveal">
+          We create<br>
+          <span class="gradient-text">digital</span><br>
+          experiences<span class="purple-dot">.</span>
+        </h1>
+
+        <p class="hero-description reveal">
+          Nous transformons les idées ambitieuses en expériences
+          digitales exceptionnelles. Design, technologie et créativité
+          réunis pour créer l'extraordinaire.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="button-primary">
+            Découvrir nos projets <span>↗</span>
+          </a>
+          <a href="#about" class="button-text">
+            Explorer le studio <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-bottom reveal">
+          <div class="hero-stat">
+            <strong data-count="120" data-suffix="+">0</strong>
+            <span>Projets créatifs</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-count="98" data-suffix="%">0</strong>
+            <span>Satisfaction client</span>
+          </div>
+          <div class="hero-stat">
+            <strong data-count="5" data-suffix="+">0</strong>
+            <span>Années d'expérience</span>
+          </div>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="planet">
-          <div class="planet-core">N</div>
+      <div class="hero-art reveal">
+        <div class="art-ring ring-one"></div>
+        <div class="art-ring ring-two"></div>
+        <div class="art-ring ring-three"></div>
+
+        <div class="art-sphere">
+          <div class="sphere-light"></div>
+          <div class="sphere-letter">N</div>
         </div>
-        <div class="floating-card card-one">
-          <span>✦</span>
-          <div><b>Creative</b><small>Design thinking</small></div>
+
+        <div class="floating-panel panel-top">
+          <span class="panel-icon">✳</span>
+          <div>
+            <strong>Creative minds</strong>
+            <small>Unlimited ideas</small>
+          </div>
         </div>
-        <div class="floating-card card-two">
-          <span>↗</span>
-          <div><b>Innovation</b><small>Future focused</small></div>
+
+        <div class="floating-panel panel-bottom">
+          <span class="panel-icon cyan">↗</span>
+          <div>
+            <strong>Future focused</strong>
+            <small>Digital innovation</small>
+          </div>
         </div>
-        <div class="visual-caption">DESIGN WITHOUT LIMITS — 2026</div>
+
+        <div class="art-index">FIG. 001 — NOVA UNIVERSE</div>
       </div>
+
+      <a href="#about" class="scroll-indicator">
+        <span></span> SCROLL TO EXPLORE
+      </a>
+
     </section>
 
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>CREATIVITY</span><i>✳</i>
+        <span>INNOVATION</span><i>✳</i>
+        <span>DESIGN</span><i>✳</i>
+        <span>TECHNOLOGY</span><i>✳</i>
+        <span>CREATIVITY</span><i>✳</i>
+        <span>INNOVATION</span><i>✳</i>
+        <span>DESIGN</span><i>✳</i>
+        <span>TECHNOLOGY</span><i>✳</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
     <section class="about section" id="about">
-      <div class="section-label">01 / QUI SOMMES-NOUS ?</div>
-      <div class="about-content">
-        <h2>Nous créons des expériences qui <span>marquent les esprits.</span></h2>
-        <p>NOVA est un studio créatif indépendant qui combine stratégie, technologie et design pour construire des marques mémorables.</p>
+      <div class="section-top reveal">
+        <span class="section-number">01 / ABOUT US</span>
+        <span class="section-line"></span>
+        <span class="section-description">L'ADN DE NOVA</span>
+      </div>
+
+      <div class="about-layout">
+        <h2 class="about-title reveal">
+          Not just digital.<br>
+          <span class="gradient-text">Digital excellence.</span>
+        </h2>
+
+        <div class="about-text reveal">
+          <p>
+            NOVA STUDIO est un univers créatif où le design rencontre
+            la technologie. Nous imaginons des expériences numériques
+            qui donnent vie aux idées et font évoluer les marques.
+          </p>
+          <p>
+            Notre approche repose sur trois piliers : une vision forte,
+            une esthétique exigeante et une technologie performante.
+          </p>
+          <a href="#contact" class="underlined-link">
+            Construisons quelque chose ensemble <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="about-banner reveal">
+        <div class="banner-content">
+          <span>OUR PHILOSOPHY</span>
+          <h3>Think different.<br><em>Create better.</em></h3>
+        </div>
+        <div class="banner-decoration">N.</div>
       </div>
     </section>
 
+    <!-- SERVICES -->
     <section class="services section" id="services">
-      <div class="section-label">02 / NOS EXPERTISES</div>
-      <h2>Nos domaines <span>d'excellence.</span></h2>
+      <div class="section-top reveal">
+        <span class="section-number">02 / EXPERTISE</span>
+        <span class="section-line"></span>
+        <span class="section-description">WHAT WE DO</span>
+      </div>
+
+      <div class="services-heading reveal">
+        <h2>Our creative<br><span class="gradient-text">universe.</span></h2>
+        <p>Des solutions digitales conçues pour faire la différence.</p>
+      </div>
 
       <div class="service-grid">
-        <article class="service-card">
-          <div class="service-icon">✳</div>
-          <span>01</span>
+
+        <article class="service-card tilt-card reveal">
+          <div class="service-top">
+            <span class="service-symbol">✳</span>
+            <span class="service-number">01</span>
+          </div>
           <h3>Web Design</h3>
-          <p>Des interfaces élégantes, intuitives et pensées pour impressionner.</p>
-          <a href="#contact">En savoir plus ↗</a>
+          <p>
+            Des interfaces modernes, élégantes et intuitives
+            qui captivent vos visiteurs.
+          </p>
+          <div class="service-tags">
+            <span>UI Design</span><span>UX Design</span><span>Prototyping</span>
+          </div>
+          <a href="#contact" class="service-link">Découvrir <span>↗</span></a>
         </article>
 
-        <article class="service-card featured">
-          <div class="service-icon">⌘</div>
-          <span>02</span>
-          <h3>Développement</h3>
-          <p>Des expériences web rapides, modernes et parfaitement optimisées.</p>
-          <a href="#contact">En savoir plus ↗</a>
+        <article class="service-card tilt-card reveal">
+          <div class="service-top">
+            <span class="service-symbol">⌘</span>
+            <span class="service-number">02</span>
+          </div>
+          <h3>Development</h3>
+          <p>
+            Des sites performants, rapides et responsives
+            développés avec des technologies modernes.
+          </p>
+          <div class="service-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <a href="#contact" class="service-link">Découvrir <span>↗</span></a>
         </article>
 
-        <article class="service-card">
-          <div class="service-icon">◈</div>
-          <span>03</span>
-          <h3>Branding</h3>
-          <p>Des identités visuelles fortes qui racontent votre histoire.</p>
-          <a href="#contact">En savoir plus ↗</a>
+        <article class="service-card tilt-card reveal">
+          <div class="service-top">
+            <span class="service-symbol">◈</span>
+            <span class="service-number">03</span>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>
+            Des identités visuelles distinctives pour
+            construire une marque reconnaissable.
+          </p>
+          <div class="service-tags">
+            <span>Branding</span><span>Logo</span><span>Visuals</span>
+          </div>
+          <a href="#contact" class="service-link">Découvrir <span>↗</span></a>
         </article>
+
       </div>
     </section>
 
-    <section class="cta section" id="contact">
-      <div class="section-label">03 / PARLONS DE VOTRE PROJET</div>
-      <h2>Une idée en tête ?<br><span>Créons quelque chose de grand.</span></h2>
-      <p>Le prochain projet exceptionnel pourrait être le vôtre.</p>
-      <a href="mailto:contact@novastudio.fr" class="primary-btn">Nous contacter ↗</a>
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+      <div class="section-top reveal">
+        <span class="section-number">03 / SELECTED WORK</span>
+        <span class="section-line"></span>
+        <span class="section-description">OUR UNIVERSE</span>
+      </div>
+
+      <div class="projects-heading reveal">
+        <h2>Selected <span class="gradient-text">creations.</span></h2>
+        <p>Quelques concepts créatifs imaginés par notre studio.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card reveal">
+          <div class="project-image project-one">
+            <div class="project-art-circle"></div>
+            <div class="project-art-text">AURA</div>
+            <span class="project-category">01 — BRANDING</span>
+            <span class="project-open">↗</span>
+          </div>
+          <div class="project-info">
+            <h3>AURA — Visual Identity</h3>
+            <span>Branding / Art Direction</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image project-two">
+            <div class="project-lines"></div>
+            <div class="project-art-text">FUTURE<br>IS NOW.</div>
+            <span class="project-category">02 — DIGITAL</span>
+            <span class="project-open">↗</span>
+          </div>
+          <div class="project-info">
+            <h3>Future — Digital Experience</h3>
+            <span>Web Design / Development</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-image project-three">
+            <div class="project-glass">NOVA<br>COLLECTIVE</div>
+            <span class="project-category">03 — CREATIVE</span>
+            <span class="project-open">↗</span>
+          </div>
+          <div class="project-info">
+            <h3>Collective — Creative Concept</h3>
+            <span>Creative Direction / Design</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="project-note">
+        * Présentations conceptuelles fictives, créées pour illustrer l'univers du studio.
+      </p>
     </section>
+
+    <!-- CTA -->
+    <section class="contact section" id="contact">
+      <div class="contact-glow"></div>
+
+      <div class="section-top reveal">
+        <span class="section-number">04 / LET'S CONNECT</span>
+        <span class="section-line"></span>
+        <span class="section-description">START SOMETHING GREAT</span>
+      </div>
+
+      <div class="contact-content reveal">
+        <span class="contact-label">HAVE A PROJECT IN MIND?</span>
+        <h2>Let's make<br><span class="gradient-text">it happen.</span></h2>
+        <p>
+          Une idée, un projet ou une ambition ?
+          Faisons passer votre vision au niveau supérieur.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">VOTRE NOM</label>
+              <input type="text" id="name" name="name"
+                placeholder="Jean Dupont" required minlength="2">
+            </div>
+
+            <div class="form-group">
+              <label for="email">VOTRE EMAIL</label>
+              <input type="email" id="email" name="email"
+                placeholder="jean@email.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">PARLEZ-NOUS DE VOTRE PROJET</label>
+            <textarea id="message" name="message"
+              placeholder="Votre idée commence ici..." required minlength="10"></textarea>
+          </div>
+
+          <button type="submit" class="button-primary submit-btn">
+            Envoyer le message <span>↗</span>
+          </button>
+
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <a href="#" class="logo">NOVA<span>.</span></a>
-    <p>© 2026 NOVA STUDIO. Tous droits réservés.</p>
-    <a href="#home">Retour en haut ↑</a>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">NOVA<span>.</span></a>
+    <p>© 2026 NOVA STUDIO — ALL RIGHTS RESERVED.</p>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
